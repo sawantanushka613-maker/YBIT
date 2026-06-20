@@ -1,0 +1,44 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f2f2f2;
+}
+
+.hed1{
+    background:#0080c0;
+    color:white;
+    text-align:center;
+    padding:8px;
+}
+
+.header1{
+    background:white;
+    padding:10px;
+    text-align:center;
+  float:left;
+  width:379px;
+}
+  
+  
+.lineco{
+  background-color:#0080c0;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  
+  .lineco h2{
+    margin:0;
+    padding:10px;
+}
+}
+.department{
+  background-color:#CACACA;
+  text-align:center;
+  margin:0;
+  padding:10px;
+    
+}
+.photo{
+  height: 300px;
+  width:400px;
+}
